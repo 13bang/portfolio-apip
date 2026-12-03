@@ -117,12 +117,12 @@ export default function Navbar() {
 
           {/* Right side controls */}
           <div className="flex items-center gap-4 relative z-[1100]">
-            <a
+            {/* <a
               href="mailto:afif.putra224@gmail.com"
               className="btn-primary text-[0.78rem] py-2 px-[1.1rem] flex-shrink-0 max-[768px]:hidden"
             >
               Hire Me
-            </a>
+            </a> */}
 
             {/* Hamburger Button - Fixed at top right on mobile */}
             <button

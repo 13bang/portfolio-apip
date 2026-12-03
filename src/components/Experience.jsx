@@ -4,6 +4,20 @@ import 'aos/dist/aos.css'
 
 const experiences = [
   {
+    role: 'IT Support',
+    company: 'PT Trimulia Bangun Persada',
+    period: 'Okt 2026 – Sekarang',
+    type: 'Current',
+    color: 'accent',
+    tasks: [
+      'Memberikan dukungan teknis IT harian, mencakup troubleshooting perangkat, jaringan, dan aplikasi bagi pengguna di lingkungan kantor.',
+      'Mengelola infrastruktur jaringan kantor, termasuk segmentasi VLAN, konfigurasi router MikroTik, dan access point Ruijie.',
+      'Membangun monitoring dan pengumpulan log terpusat menggunakan LibreNMS dan Wazuh.',
+      'Menyusun dokumentasi jaringan dan inventaris perangkat.',
+    ],
+    tags: ['IT Support', 'Troubleshooting', 'MikroTik', 'VLAN', 'Monitoring', 'Dokumentasi'],
+  },
+  {
     role: 'Web Developer Intern',
     company: 'Anandam Computer',
     period: 'Nov 2025 – Mei 2026',
@@ -57,7 +71,7 @@ export default function Experience() {
           <p className="section-label">Career</p>
           <h2 className="section-title">Pengalaman & Pendidikan</h2>
           <p className="section-desc">
-            Melalui pendidikan di SMK dan kesempatan magang di industri, saya banyak belajar mempraktikkan teori ke dalam proyek nyata, mulai dari pembuatan website hingga pengelolaan sistem.
+            Melalui pendidikan di SMK dan pengalaman kerja di industri, saya banyak belajar mempraktikkan teori ke dalam pekerjaan nyata, mulai dari dukungan teknis dan pengelolaan jaringan hingga pembuatan aplikasi.
           </p>
         </div>
 
@@ -149,20 +163,22 @@ export default function Experience() {
               <div className="flex flex-col gap-3">
                 <div className="flex justify-between text-[0.68rem] text-[var(--text-dim)]">
                   <span>Jul 2022</span>
-                  <span>Mei 2026</span>
+                  <span>Sekarang</span>
                 </div>
+                {/* Lebar tiap segmen = jumlah bulan (Jul 2022 – Des 2026) */}
                 <div className="flex h-2 rounded overflow-hidden bg-[var(--bg-3)] gap-[2px]">
-                  <div className="flex-[4] bg-[var(--green)] opacity-70 rounded-l" title="SMKN 2 Klaten" />
-                  <div className="flex-[0.1] bg-transparent" />
-                  <div className="flex-[2] bg-[var(--accent-2)] opacity-80" title="PT Malifax" />
-                  <div className="flex-[0.1] bg-transparent" />
-                  <div className="flex-[2] bg-[var(--accent)] opacity-90 rounded-r" title="Anandam Computer" />
+                  <div className="flex-[30] bg-[var(--green)] opacity-70 rounded-l" title="SMKN 2 Klaten (Jul 2022 – Mei 2025)" />
+                  <div className="flex-[6] bg-[var(--accent-2)] opacity-80" title="PT Malifax (Mei – Nov 2025)" />
+                  <div className="flex-[5] bg-[var(--accent)] opacity-90" title="Anandam Computer (Nov 2025 – Mei 2026)" />
+                  {/* <div className="flex-[5] bg-transparent" /> */}
+                  <div className="flex-[2] bg-[#f5a623] opacity-90 rounded-r" title="PT Trimulia Bangun Persada (Okt 2026 – Sekarang)" />
                 </div>
                 <div className="flex gap-5">
                   {[
                     { color: 'var(--green)', label: 'SMK' },
                     { color: 'var(--accent-2)', label: 'PT Malifax' },
                     { color: 'var(--accent)', label: 'Anandam' },
+                    { color: '#f5a623', label: 'TBP' },
                   ].map(item => (
                     <span key={item.label} className="flex items-center gap-[0.35rem] text-[0.68rem] text-[var(--text-muted)]">
                       <i className="w-2 h-2 rounded-sm inline-block" style={{ background: item.color }} />

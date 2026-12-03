@@ -87,8 +87,8 @@ export default function Hero() {
             <span className="text-[var(--text-muted)] text-[0.45em] font-normal tracking-[0.05em] uppercase mb-[0.3rem]">
               Muhammad Afif Saifuddin
             </span>
-            <span className="text-[var(--text)]">Full Stack</span>
-            <span className="text-[var(--accent)]">Web Developer</span>
+            <span className="text-[var(--text)]">IT</span>
+            <span className="text-[var(--accent)]">Support</span>
           </h1>
 
           {/* Desc */}
@@ -97,10 +97,11 @@ export default function Hero() {
             data-aos-delay="300"
             className="text-[var(--text-muted)] text-[0.95rem] leading-[1.75] mb-8"
           >
-            Siswa SIJA SMK Negeri 2 Klaten dengan pengalaman praktis membangun website
-            menggunakan <strong className="text-[var(--text)] font-medium">PHP, JavaScript, React JS</strong>, dan{' '}
-            <strong className="text-[var(--text)] font-medium">NestJS</strong>.
-            Memiliki ketertarikan besar pada pengembangan frontend, backend, hingga deployment infrastruktur.
+            SIJA SMK Negeri 2 Klaten dengan pengalaman praktis di bidang{' '}
+            <strong className="text-[var(--text)] font-medium">dukungan teknis IT</strong>,{' '}
+            <strong className="text-[var(--text)] font-medium">jaringan dan administrasi sistem</strong>, serta{' '}
+            <strong className="text-[var(--text)] font-medium">pengembangan web</strong>.
+            Terbiasa menangani masalah teknis sehari-hari hingga membangun dan merawat infrastruktur.
           </p>
 
           {/* Actions */}
@@ -168,7 +169,7 @@ export default function Hero() {
               className="float-anim absolute top-6 -right-5 flex items-center gap-[0.35rem] px-[0.85rem] py-[0.4rem] rounded-[var(--radius)] border border-[rgba(62,207,142,0.2)] bg-[rgba(10,10,10,0.9)] backdrop-blur-[10px] text-[0.72rem] text-[var(--green)] whitespace-nowrap"
             >
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><polyline points="20 6 9 17 4 12"/></svg>
-              React & NestJS
+              Web & Networking
             </div>
 
             {/* Badge 2 */}
@@ -178,7 +179,7 @@ export default function Hero() {
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                 <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
               </svg>
-              System Engineer
+              IT Support
             </div>
           </div>
         </div>

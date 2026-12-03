@@ -19,7 +19,7 @@ const approaches = [
       </svg>
     ),
     title: 'Terstruktur & Rapi',
-    desc: 'Berusaha menulis baris kode yang rapi dan terorganisir agar mudah dibaca oleh rekan satu tim.',
+    desc: 'Berusaha bekerja rapi dan terorganisir, mulai dari kode hingga dokumentasi, agar mudah dipahami rekan satu tim.',
   },
   {
     icon: (
@@ -58,16 +58,22 @@ export default function About() {
           {/* Left */}
           <div data-aos="fade-right">
             <p className="section-label">About Me</p>
-            <h2 className="section-title">Dari Baris Kode<br />Hingga Deployment</h2>
+            <h2 className="section-title">Tentang Saya</h2>
             <p className="text-[var(--text-muted)] text-[0.92rem] leading-[1.8] mb-4">
-              Saya adalah siswa jurusan <strong className="text-[var(--text)] font-medium">Sistem Informasi Jaringan dan Aplikasi (SIJA)</strong> di
-              SMK Negeri 2 Klaten yang menaruh minat besar pada pengembangan teknologi web.
-              Melalui pengalaman magang di dua tempat berbeda, saya berkesempatan untuk ikut serta membangun
-              aplikasi nyata, mulai dari sistem manajemen stok hingga marketplace.
+              Saya lulusan <strong className="text-[var(--text)] font-medium">SMK Negeri 2 Klaten</strong> jurusan{' '}
+              <strong className="text-[var(--text)] font-medium">Sistem Informasi Jaringan dan Aplikasi (SIJA)</strong>.
+              Melalui pengalaman di beberapa tempat berbeda, saya terlibat langsung dalam dukungan teknis IT,
+              pengelolaan jaringan dan sistem, hingga pembangunan aplikasi nyata.
             </p>
             <p className="text-[var(--text-muted)] text-[0.92rem] leading-[1.8] mb-4">
-              Dalam proses pengembangannya, saya memiliki pengalaman praktis menggunakan <strong className="text-[var(--text)] font-medium">React JS (Vite), NestJS, dan PHP</strong>.
-              Selain itu, saya juga pernah mempraktikkan tahap deployment menggunakan <strong className="text-[var(--text)] font-medium">Docker, PM2</strong>, serta <strong className="text-[var(--text)] font-medium">Cloudflare Tunnel</strong>.
+              Dalam <strong className="text-[var(--text)] font-medium">IT support</strong>, saya terbiasa menangani
+              troubleshooting perangkat dan aplikasi, membantu pengguna menyelesaikan kendala teknis sehari-hari,
+              mengelola jaringan kantor (VLAN, router, dan access point), memantau sistem, serta menyusun dokumentasi
+              dan inventaris perangkat.
+            </p>
+            <p className="text-[var(--text-muted)] text-[0.92rem] leading-[1.8] mb-4">
+              Selain itu, saya berpengalaman dalam pengembangan web dengan <strong className="text-[var(--text)] font-medium">React JS, NestJS, dan PHP</strong>,
+              serta pernah menggunakan <strong className="text-[var(--text)] font-medium">Docker, PM2</strong>, dan <strong className="text-[var(--text)] font-medium">Cloudflare Tunnel</strong> untuk deployment.
               Saya sangat antusias untuk terus belajar dan mengeksplorasi hal-hal baru.
             </p>
 
@@ -78,15 +84,15 @@ export default function About() {
                 { label: 'Program', value: 'SIJA (2022–2026)' },
                 { label: 'Email', value: 'afif.putra224@gmail.com' },
                 { label: 'Phone', value: '+62 895-3757-06990' },
-                {
-                  label: 'Status',
-                  value: (
-                    <span className="flex items-center gap-[0.4rem] text-[var(--green)]">
-                      <span className="status-dot" />
-                      Available
-                    </span>
-                  ),
-                },
+                // {
+                //   label: 'Status',
+                //   value: (
+                //     <span className="flex items-center gap-[0.4rem] text-[var(--green)]">
+                //       <span className="status-dot" />
+                //       Available
+                //     </span>
+                //   ),
+                // },
               ].map((item, i) => (
                 <div
                   key={i}
