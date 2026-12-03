@@ -58,7 +58,7 @@ export default function Contact() {
   }, [])
 
   return (
-    <section id="contact" className="py-12">
+    <section id="contact" className="py-12 overflow-x-hidden">
       <div className="container">
         <div className="grid grid-cols-2 gap-16 items-start max-[900px]:grid-cols-1 max-[900px]:gap-12">
 
